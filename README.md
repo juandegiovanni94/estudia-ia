@@ -1,51 +1,51 @@
 # Estudia-IA
 
-Proyecto del curso de Desarrollo de IA.
+Final project for the Building AI course.
 
-## Resumen
+## Summary
 
-Estudia-IA es una propuesta de asistente de inteligencia artificial para apoyar a estudiantes de Ingeniería Civil. A partir de materiales académicos autorizados, transforma temas complejos en explicaciones claras, preguntas de práctica y planes de estudio ajustados a las necesidades de cada estudiante.
+Estudia-IA is an artificial intelligence assistant proposal that helps Civil Engineering students understand complex topics through clear explanations, practice questions, and personalized study plans based on authorized course materials.
 
-## Antecedentes
+## Background
 
-En los cursos de Ingeniería Civil, algunos temas requieren relacionar conceptos, fórmulas y situaciones prácticas. Cuando un estudiante tiene dificultades, no siempre identifica con claridad qué debe repasar ni encuentra explicaciones adaptadas a su nivel de comprensión.
+Civil Engineering courses often require students to connect concepts, formulas, and practical situations. When students experience difficulties, they may not know what to review or where to find explanations that match their current level of understanding.
 
-Estudia-IA busca apoyar el estudio autónomo mediante recursos personalizados, sin sustituir al docente ni las actividades de aprendizaje desarrolladas en clase.
+Estudia-IA aims to support independent learning through personalized study resources. It does not replace the teacher, classroom learning, or the student’s own responsibility.
 
-## ¿Cómo se utiliza?
+## How is it used?
 
-El estudiante selecciona un tema, por ejemplo, topografía, estructuras, vías o hidráulica, y plantea una duda o indica qué aspecto desea reforzar.
+A student selects a topic, such as surveying, structural analysis, roads, or hydraulics, and asks a question or identifies an area that needs reinforcement.
 
-La herramienta podría:
+The tool could:
 
-- Explicar el tema con lenguaje claro
-- Proponer preguntas de práctica con retroalimentación
-- Sugerir una ruta de estudio breve
-- Recomendar revisar materiales institucionales relacionados
-- Invitar al estudiante a verificar sus resultados y consultar al docente cuando sea necesario
+- Explain a topic using clear language
+- Generate practice questions with feedback
+- Suggest a short study plan
+- Recommend relevant authorized course materials
+- Encourage students to verify results and consult their teacher when needed
 
-La solución estaría dirigida a estudiantes y docentes como apoyo complementario al proceso formativo.
+The solution is intended for students and teachers as complementary support for the learning process.
 
-## Fuentes de datos y métodos de IA
+## Data sources and AI methods
 
-La herramienta utilizaría materiales autorizados por los docentes, tales como guías de clase, ejercicios, rúbricas y documentos institucionales. También podría usar preguntas elaboradas específicamente para fines pedagógicos.
+The tool would use materials authorized by teachers, such as class guides, exercises, rubrics, and institutional documents. It could also use questions created specifically for educational purposes.
 
-Se podrían emplear técnicas de procesamiento de lenguaje natural para interpretar las preguntas de los estudiantes, recuperar información pertinente de los materiales disponibles y generar explicaciones o ejercicios adaptados al tema consultado.
+Natural language processing techniques could be used to interpret student questions, retrieve relevant information from available materials, and generate explanations or practice exercises adapted to the requested topic.
 
-## Desafíos
+## Challenges
 
-Estudia-IA no reemplaza el criterio profesional, la enseñanza del docente ni la responsabilidad del estudiante. Sus respuestas pueden contener errores o simplificaciones, por lo que deben verificarse con fuentes académicas y acompañamiento docente.
+Estudia-IA does not replace professional judgment, teacher guidance, or student responsibility. Its responses may contain errors or oversimplifications, so students should verify the information using academic sources and teacher feedback.
 
-También será necesario proteger los datos personales, utilizar únicamente materiales autorizados y evitar que la herramienta facilite respuestas automáticas en actividades evaluativas.
+The project must protect personal data, use only authorized materials, and avoid providing automatic answers for graded assessments.
 
-## ¿Qué sigue?
+## What next?
 
-En una etapa posterior, Estudia-IA podría convertirse en un prototipo con una biblioteca organizada de materiales, un sistema de seguimiento del progreso y recomendaciones de estudio basadas en las dificultades más frecuentes.
+In a later stage, Estudia-IA could become a prototype with an organized learning-material library, progress tracking, and study recommendations based on common student difficulties.
 
-Para desarrollarlo se requeriría la participación de docentes, estudiantes y especialistas en IA educativa, además de pruebas continuas para evaluar su utilidad y confiabilidad.
+Its development would require collaboration among teachers, students, and AI education specialists, as well as continuous testing to assess usefulness and reliability.
 
-## Agradecimientos
+## Acknowledgments
 
-- Inspirado en el curso Desarrollo de IA de Elements of AI
-- Idea elaborada para fines educativos
-- No se ha utilizado código, imágenes ni datos de terceros en esta propuesta
+- Inspired by the Building AI course from Elements of AI
+- This idea was created for educational purposes
+- No third-party code, images, or data have been used in this proposal
